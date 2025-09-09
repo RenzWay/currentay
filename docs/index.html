@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currentay - Dashboard Keuangan</title>
+  <script type="module" crossorigin src="/assets/main-C-p0g_gy.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/auto-DqWG8juF.js">
+  <link rel="stylesheet" crossorigin href="/assets/auto-BmH8rndh.css">
+</head>
+
+<body>
+    <nav-bar></nav-bar>
+
+    <main>
+        <div class="welcome-section">
+            <h1><i class="fas fa-chart-pie me-3"></i>Dashboard Keuangan</h1>
+            <p>Pantau dan kelola keuangan Anda dengan mudah</p>
+        </div>
+
+        <div class="quick-actions">
+            <a href="/views/transaksi/index.html" class="btn btn-quick-action">
+                <i class="fas fa-plus me-2"></i>Tambah Transaksi
+            </a>
+            <a href="/views/statistic/index.html" class="btn btn-quick-action">
+                <i class="fas fa-chart-bar me-2"></i>Lihat Statistik
+            </a>
+        </div>
+
+        <!-- Header Summary Cards -->
+        <header class="container conta-main">
+            <div class="conta">
+                <i class="fas fa-arrow-trend-up text-success mb-3" style="font-size: 2rem; opacity: 0.7;"></i>
+                <h6>Total Pemasukan</h6>
+                <h3 class="current-in text-success">Rp 0</h3>
+                <p>Loading...</p>
+            </div>
+
+            <div class="conta">
+                <i class="fas fa-arrow-trend-down text-danger mb-3" style="font-size: 2rem; opacity: 0.7;"></i>
+                <h6>Total Pengeluaran</h6>
+                <h3 class="current-in text-danger">Rp 0</h3>
+                <p>Loading...</p>
+            </div>
+
+            <div class="conta div3">
+                <i class="fas fa-wallet text-primary mb-3" style="font-size: 2rem; opacity: 0.7;"></i>
+                <h6>Saldo</h6>
+                <h3 class="text-primary">Rp 0</h3>
+                <p>Loading...</p>
+            </div>
+        </header>
+
+        <!-- Charts and Transaction History -->
+        <section class="container conta-section">
+            <chart-mini></chart-mini>
+            <transaction-history></transaction-history>
+        </section>
+
+        <!-- Empty State (untuk user baru) -->
+        <div id="emptyState" class="container" style="display: none;">
+            <div class="empty-state">
+                <i class="fas fa-piggy-bank"></i>
+                <h4>Selamat Datang di Currentay!</h4>
+                <p>Mulai catat transaksi keuangan Anda untuk melihat analisis dan statistik yang berguna</p>
+                <a href="pages/transaction.html" class="btn btn-primary btn-lg">
+                    <i class="fas fa-plus me-2"></i>Tambah Transaksi Pertama
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer-bar></footer-bar>
+
+</body>
+
+</html>
