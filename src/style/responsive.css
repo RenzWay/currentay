@@ -1,0 +1,148 @@
+@media only screen and (max-width: 440px) {
+  .header > .pc {
+    display: none !important;
+  }
+
+  .header > .mobile {
+    display: block !important;
+  }
+
+  .conta-main,
+  .conta-section {
+    grid-template-columns: 1fr !important;
+  }
+  .conta-main .div3 {
+    grid-column: auto !important;
+  }
+  .conta {
+    max-width: 300px !important;
+  }
+}
+
+@media only screen and (min-width: 577px) and (max-width: 976px) {
+  .header > .pc {
+    display: block !important;
+  }
+  .header > .mobile {
+    display: none !important;
+  }
+
+  .conta-main,
+  .conta-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .conta-main .div3 {
+    grid-column: span 2;
+  }
+  .conta {
+    max-width: 100%;
+  }
+}
+
+@media only screen and (min-width: 977px) {
+  .header > .pc {
+    display: block !important;
+  }
+  .header > .mobile {
+    display: none !important;
+  }
+
+  .conta-main,
+  .conta-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .conta-main .div3 {
+    grid-column: span 2;
+  }
+  .conta {
+    max-width: 100%;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-container {
+    margin: 1rem;
+    border-radius: 15px;
+  }
+
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .charts-section {
+    padding: 1rem;
+  }
+
+  .chart-container {
+    padding: 1rem;
+    min-height: 300px;
+  }
+
+  .chart-canvas {
+    height: 250px !important;
+  }
+
+  .conta-main {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .conta {
+    padding: 1.5rem;
+  }
+
+  .conta h3 {
+    font-size: 1.8rem;
+  }
+
+  .conta-section {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .welcome-section h1 {
+    font-size: 2rem;
+  }
+
+  .welcome-section {
+    padding: 2rem 1rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .conta {
+    padding: 1rem;
+  }
+
+  .conta h3 {
+    font-size: 1.5rem;
+  }
+
+  .welcome-section h1 {
+    font-size: 1.5rem;
+  }
+  .page-header {
+    padding: 1.5rem 1rem;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .summary-card {
+    padding: 1rem;
+  }
+
+  .chart-title {
+    font-size: 1.1rem;
+  }
+}
